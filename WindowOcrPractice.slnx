@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ImagePreprocess/ImagePreprocess.csproj" />
+  <Project Path="Ocr/Ocr.csproj" />
+  <Project Path="WindowCapture/WindowCapture.csproj" />
+</Solution>

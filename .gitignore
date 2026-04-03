@@ -416,3 +416,12 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# My files
+*.png
+*.txt
+**/bin/
+**/obj/
+**/launchSettings.json
+Ocr/res/SnippingTool/*
+Ocr/res/tessdata/*
